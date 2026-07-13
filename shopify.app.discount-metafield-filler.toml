@@ -1,7 +1,7 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
 client_id = "6ffa599555fc1d420c78f9a137bd870d"
-application_url = "https://example.com"
+application_url = "https://discount-filter-app.onrender.com/"
 embedded = true
 name = "Discount metafield filler"
 
@@ -13,8 +13,7 @@ api_version = "2026-10"
 scopes = "read_products,write_metaobject_definitions,write_metaobjects,write_products"
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = [ "https://discount-filter-app.onrender.com/api/auth" ]
 
 [build]
-include_config_on_deploy = true
 automatically_update_urls_on_dev = true
