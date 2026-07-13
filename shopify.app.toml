@@ -2,7 +2,7 @@
 
 client_id = "6022e26735ae32bb672e9be12cce4997"
 name = "Discount metafield filler"
-application_url = "https://example.com"
+application_url = "https://discount-filter-app.onrender.com/"
 embedded = true
 
 [build]
@@ -24,7 +24,7 @@ api_version = "2026-10"
 scopes = "read_products,write_metaobject_definitions,write_metaobjects,write_products"
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = [ "https://discount-filter-app.onrender.com/api/auth" ]
 
 [product.metafields.app.demo_info]
 type = "single_line_text_field"
